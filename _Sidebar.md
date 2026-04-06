@@ -23,7 +23,7 @@
   - 데이터 모델링
 ---
 ### [3. Log (기록)](https://github.com/looosemycoool/CapstoneDesign_6_Encore/wiki/Log-%7C-%EA%B8%B0%EB%A1%9D)
-- [Meeting Logs] (https://github.com/looosemycoool/CapstoneDesign_6_Encore/wiki/Meeting-Logs-%7C-%EA%B8%B0%EB%A1%9D)
+- [Meeting Logs](https://github.com/looosemycoool/CapstoneDesign_6_Encore/wiki/Meeting-Logs-%7C-%EA%B8%B0%EB%A1%9D)
   - 회의록
 - Troubleshooting
   - 오류 해결 기록

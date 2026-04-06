@@ -3,7 +3,7 @@
 - 목표
 ---
 ### [1. Onboarding (우리 팀 규칙)](https://github.com/looosemycoool/CapstoneDesign_6_Encore/wiki/Onboarding-%7C-%EC%9A%B0%EB%A6%AC-%ED%8C%80-%EA%B7%9C%EC%B9%99)
-- Ground Rules
+- [Ground Rules](https://github.com/looosemycoool/CapstoneDesign_6_Encore/wiki/Ground-Rules-%7C-%EC%9A%B0%EB%A6%AC-%ED%8C%80-%EA%B7%9C%EC%B9%99)
   - 회의 시간
   - 소통 방식
   - 팀 운영 규칙

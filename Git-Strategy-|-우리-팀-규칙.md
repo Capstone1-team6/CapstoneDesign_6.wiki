@@ -26,13 +26,11 @@ git checkout -b feature/login-page
 git checkout -b fix/button-error
 </code></pre>
 <h3>브랜치 이름 규칙</h3>
-<p>아래는</p>
 <pre><code class="language-bash"># ✅ 좋은 예
 feature/login-page
 feature/user-profile
 fix/api-timeout
 fix/css-layout
-
 # ❌ 나쁜 예
 feature/로그인페이지  # 한글 사용 X
 feature/LOGIN        # 대문자 사용 X

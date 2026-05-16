@@ -7,14 +7,11 @@
   - 회의 시간
   - 소통 방식
 - [Git Strategy](https://github.com/looosemycoool/CapstoneDesign_6_Encore/wiki/Git-Strategy-%7C-%EC%9A%B0%EB%A6%AC-%ED%8C%80-%EA%B7%9C%EC%B9%99)
-  - 브랜치 전략
-  - 커밋 & PR 규칙
+
 ---
 ### [2. Docs (설계 문서)](https://github.com/looosemycoool/CapstoneDesign_6_Encore/wiki/Docs-%7C-%EC%84%A4%EA%B3%84-%EB%AC%B8%EC%84%9C)
 - Requirements
-  - 서비스 기획서
   - 요구사항 명세
-  - 제품 백로그
   - 유저 시나리오
 - API Spec
   - API 명세서

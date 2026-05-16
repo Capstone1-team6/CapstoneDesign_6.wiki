@@ -20,17 +20,11 @@
 ---
 ### [3. Log (기록)](https://github.com/looosemycoool/CapstoneDesign_6_Encore/wiki/Log-%7C-%EA%B8%B0%EB%A1%9D)
 - [Meeting Logs](https://github.com/looosemycoool/CapstoneDesign_6_Encore/wiki/Meeting-Logs-%7C-%EA%B8%B0%EB%A1%9D)
-  - 회의록
 - Troubleshooting
   - 오류 해결 기록
 - ADR
   - 기술 선택 이유
 - Learning Log
   - 개인 / 팀 학습 정리
-  - AI 활용 로그
-  - 사용성 테스트 결과
 ---
 ### [4. Retrospective (회고)](https://github.com/looosemycoool/CapstoneDesign_6_Encore/wiki/Retrospective-%7C-%ED%9A%8C%EA%B3%A0)
-- Sprint Retrospective
-  - 회고
-  - 개선 사항

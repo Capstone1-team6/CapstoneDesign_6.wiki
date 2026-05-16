@@ -1,6 +1,6 @@
 <html>
 <body>
-＃＃ 프로젝트 시작하기
+## 프로젝트 시작하기
 <!--StartFragment--><h3>초기 세팅</h3>
 <pre><code class="language-bash"># 1. 저장소 클론
 git clone 저장소.git

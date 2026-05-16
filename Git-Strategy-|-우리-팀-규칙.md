@@ -123,6 +123,32 @@ feature/ | 기능 단위 별 작업 브랜치
 hotfix/ | 비상
 chore/ | 설정 관련 브랜치
 
+<!--StartFragment--><h3>작업 브랜치</h3>
+
+<ul>
+<li>형식: <code>feature/&lt;기능&gt;-&lt;이니셜&gt;</code></li>
+<li>버그: <code>hostfix/&lt;수정 부분&gt;-&lt;이니셜&gt;</code></li>
+<li>세팅: <code>chore/&lt;내용&gt;-&lt;이니셜&gt;</code></li>
+</ul>
+<h2>커밋 규칙</h2>
+<h3>형식</h3>
+<pre><code class="language-bash">type: &lt;작업내용&gt;
+</code></pre>
+<h3>type 목록</h3>
+
+type | 사용하는 곳
+-- | --
+feat | 기능 추가
+fix | 버그 수정
+refactor | 리팩토링(동작은 동일)
+style | CSS/레이아웃
+docs | 문서
+chore | 설정
+
+
+<!-- notionvc: ba391a9a-e12f-419c-9307-a1881398b2cc --><!--EndFragment-->
+</body>
+</html>
 
 <!-- notionvc: a8f484d8-5897-40bb-902b-f119b94315f2 --><!--EndFragment-->
 </body>

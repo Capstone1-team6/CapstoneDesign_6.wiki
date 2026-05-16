@@ -15,13 +15,10 @@ fix/버그명     # 버그 수정 (여기서 작업 ✅)
 <h3>작업 시작 전 (매번!)</h3>
 <pre><code class="language-bash"># 1. main 브랜치로 이동
 git checkout main
-
 # 2. 최신 코드 받기
 git pull origin main
-
 # 3. 새 브랜치 생성 (기능 개발)
 git checkout -b feature/login-page
-
 # 또는 (버그 수정)
 git checkout -b fix/button-error
 </code></pre>
@@ -59,10 +56,8 @@ mywork               # 의미 불명확
 </ol>
 <pre><code class="language-markdown">## 🏷️ 이슈 타입
 - [x] 기능 추가 (Feature)
-
 ## 📋 설명
 로그인 페이지를 구현합니다.
-
 ## ✅ 작업 내용
 - [ ] 로그인 페이지 UI 작성
 - [ ] 로그인 폼 컴포넌트 분리
@@ -71,19 +66,15 @@ mywork               # 의미 불명확
 <h3>STEP 2: 브랜치 생성 &amp; 작업</h3>
 <pre><code class="language-bash"># 이슈 번호가 #5라면
 git checkout -b feature/login-page
-
 # 코드 작성...
 </code></pre>
 <h3>STEP 3: 커밋 &amp; 푸시</h3>
 <pre><code class="language-bash"># 변경 사항 확인
 git status
-
 # 파일 추가 (전체)
 git add .
-
 # 커밋
 git commit -m &quot;feat: 로그인 페이지 UI 구현&quot;
-
 # 푸시
 git push origin feature/login-page
 </code></pre>
